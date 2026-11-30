@@ -3,7 +3,7 @@
 function configureLinks() {
   const links = {
     twitter: "https://x.com/dickthememecoin",
-    pumpfun: "https://pump.fun"
+    pumpfun: "https://pump.fun/coin/6mT2RdPbx83CtKfNhHicZVKBsyBRkZccdYc5dHJZpump"
   };
 
   document.querySelector("#twitter").href = links.twitter;
